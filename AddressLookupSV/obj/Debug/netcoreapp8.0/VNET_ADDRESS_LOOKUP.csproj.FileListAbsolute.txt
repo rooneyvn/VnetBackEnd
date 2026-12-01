@@ -1,5 +1,0 @@
-D:\MyData\VNET\Projects\TopGPS\V3\New folder\AddressLookupSV\obj\Debug\netcoreapp8.0\VNET_ADDRESS_LOOKUP.csproj.AssemblyReference.cache
-D:\MyData\VNET\Projects\TopGPS\V3\New folder\AddressLookupSV\obj\Debug\netcoreapp8.0\rpswa.dswa.cache.json
-D:\MyData\VNET\Projects\TopGPS\V3\New folder\AddressLookupSV\obj\Debug\netcoreapp8.0\VNET_ADDRESS_LOOKUP.GeneratedMSBuildEditorConfig.editorconfig
-D:\MyData\VNET\Projects\TopGPS\V3\New folder\AddressLookupSV\obj\Debug\netcoreapp8.0\VNET_ADDRESS_LOOKUP.csproj.CoreCompileInputs.cache
-D:\MyData\VNET\Projects\TopGPS\V3\New folder\AddressLookupSV\obj\Debug\netcoreapp8.0\VNET_ADDRESS_LOOKUP.MvcApplicationPartsAssemblyInfo.cache
