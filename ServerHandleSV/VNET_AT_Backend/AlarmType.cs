@@ -1,0 +1,17 @@
+namespace VNET_AT_Backend;
+
+public enum AlarmType
+{
+	NONE = 0,
+	SOS = 1,
+	LOW_BATTERY = 2,
+	POWER_CUT = 3,
+	SHOCK = 4,
+	GEOFENCE_IN = 5,
+	GEOFENCE_OUT = 6,
+	OVERSPEED = 7,
+	REMOVE_BRACELET = 8,
+	FALL_DOWN = 9,
+	HEART_RATE_ABNORMAL = 10,
+	UNKNOWN = 99
+}

@@ -1,0 +1,8 @@
+namespace VNET_REPORT_APIS;
+
+public enum TIME_DRIVING_TYPE
+{
+	ALLL,
+	OVER_STANDARD,
+	BELOW_STANDARD
+}

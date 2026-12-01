@@ -1,0 +1,12 @@
+[
+  {
+    "ContainingType": "VNET_KAFKA_HANDLE.Controllers.PingController",
+    "Method": "Get",
+    "RelativePath": "api/Ping",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

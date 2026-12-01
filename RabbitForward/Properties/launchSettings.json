@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "VNET_KAFKA_HANDLE": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:11240;http://localhost:11241"
+    }
+  }
+}

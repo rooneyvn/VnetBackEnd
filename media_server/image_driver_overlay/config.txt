@@ -1,0 +1,3 @@
+MYSQL_CONNECTION_STRING=SERVER=172.23.12.4;PORT=9306;DATABASE=vitrioto;UID=admin;PASSWORD=up&R1M4M4xO1;default command timeout=300;SslMode=None;CharSet=utf8;AllowPublicKeyRetrieval=True;ConvertZeroDateTime=True;TreatTinyAsBoolean=false;
+MONGODB_CONNECTION_STRING=mongodb://vnet_backend:Vnetpass%40%21%232025@172.23.12.4:20007/vnet_data
+MONGODB_BACKUP_CONNECTION_STRING=

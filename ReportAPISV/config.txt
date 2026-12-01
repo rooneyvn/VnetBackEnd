@@ -1,0 +1,5 @@
+HOST=localhost
+API_PORT=20000
+MYSQL_CONNECTION_STRING=SERVER=localhost;PORT=9306;DATABASE=vitrioto;UID=admin;PASSWORD=up&R1M4M4xO1;default command timeout=300;SslMode=None;CharSet=utf8;TreatTinyAsBoolean=false;
+POSTGIS_CONNECTION_STRING=Host=localhost;Port=13455;Database=gis;Username=vnet_backend;Password=Vnetpass@!#2025;
+MONGODB_CONNECTION_STRING=mongodb://vnet_backend:Vnetpass%40%21%232025@localhost:20007/vnet_data

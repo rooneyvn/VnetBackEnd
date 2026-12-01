@@ -1,0 +1,42 @@
+# Cau hinh VNET_MEDIA_SERVER — copy thanh config.txt dat canh file chay (config.txt da bi gitignore)
+# Thieu key nao thi dung gia tri mac dinh ghi o duoi.
+
+# Dia chi Kestrel lang nghe. Thay the truc tiep flask_media_server.py -> cong 5556.
+# Neu dat nginx phia truoc thi doi thanh http://127.0.0.1:5557 va de nginx nghe 5556.
+LISTEN_URL=http://0.0.0.0:5555
+
+# Thu muc anh {base}/{imei}/{yy-MM-dd}/, nhieu thu muc cach nhau dau phay.
+# Thu tu co y nghia: endpoint dung o base dir dau tien co anh.
+MEDIA_BASE_DIRS=/data/media/images,/data/media1/images
+
+# Thu muc video {VIDEO_BASE_DIR}/{imei}/{filename}
+VIDEO_BASE_DIR=/data/media/qcvn-videos
+
+# So giay cache ket qua anh moi nhat cua moi IMEI (0 = luon kiem tra lai mtime thu muc)
+LATEST_CACHE_SECONDS=10
+
+# So IMEI xu ly song song trong mot request /lastphoto
+LASTPHOTO_MAX_PARALLELISM=8
+
+# true khi co nginx phia truoc cau hinh location internal (xem deploy/nginx-vnet-media.conf)
+USE_X_ACCEL_REDIRECT=false
+X_ACCEL_PREFIX=/internal-files
+
+# Trace | Debug | Information | Warning | Error
+LOG_LEVEL=Information
+
+# Cu moi N giay ghi log so request theo tung endpoint: thanh cong (2xx/3xx) / that bai (4xx) / loi (5xx). 0 = tat
+REQUEST_STATS_INTERVAL_SECONDS=10
+
+# Mau console: auto (chi khi chay tren terminal, tat khi chay duoi systemd/redirect ra file) | true | false
+LOG_COLOR=auto
+
+# Khoa bao ve DELETE /image va /debug-scan: client phai gui header "X-Api-Key: <khoa>".
+# De trong = khong kiem tra (nhu ban cu). NEN dat 1 chuoi ngau nhien dai khi chay that.
+ADMIN_API_KEY=
+
+# So ngay toi da cua khoang from..to trong /images (chong request quet qua nhieu thu muc). 0 = khong gioi han
+IMAGES_MAX_DAYS=366
+
+# Video sua doi trong N giay gan nhat coi la dang upload (409 khi tai)
+VIDEO_STABLE_SECONDS=30

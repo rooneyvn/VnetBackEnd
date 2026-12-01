@@ -1,0 +1,7 @@
+namespace VNET_REPORT_APIS;
+
+public enum REPORT_TYPE
+{
+	DRIVER,
+	DRIVER_VEHICLE
+}

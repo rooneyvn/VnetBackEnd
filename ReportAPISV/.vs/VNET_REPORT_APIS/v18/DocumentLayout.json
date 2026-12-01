@@ -1,0 +1,215 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MyData\\VNET\\Projects\\TopGPS\\V3\\New folder\\ReportAPISV\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{09C5B77B-474E-42FB-D2F3-AF6F8F55B518}|VNET_REPORT_APIS.csproj|d:\\mydata\\vnet\\projects\\topgps\\v3\\new folder\\reportapisv\\vnet_report_apis.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{09C5B77B-474E-42FB-D2F3-AF6F8F55B518}|VNET_REPORT_APIS.csproj|solutionrelative:vnet_report_apis.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09C5B77B-474E-42FB-D2F3-AF6F8F55B518}|VNET_REPORT_APIS.csproj|d:\\mydata\\vnet\\projects\\topgps\\v3\\new folder\\reportapisv\\vnet_report_apis\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09C5B77B-474E-42FB-D2F3-AF6F8F55B518}|VNET_REPORT_APIS.csproj|solutionrelative:vnet_report_apis\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09C5B77B-474E-42FB-D2F3-AF6F8F55B518}|VNET_REPORT_APIS.csproj|d:\\mydata\\vnet\\projects\\topgps\\v3\\new folder\\reportapisv\\vnet_report_apis.models\\vitriotouser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09C5B77B-474E-42FB-D2F3-AF6F8F55B518}|VNET_REPORT_APIS.csproj|solutionrelative:vnet_report_apis.models\\vitriotouser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09C5B77B-474E-42FB-D2F3-AF6F8F55B518}|VNET_REPORT_APIS.csproj|d:\\mydata\\vnet\\projects\\topgps\\v3\\new folder\\reportapisv\\vnet_report_apis.dao\\mongocommon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09C5B77B-474E-42FB-D2F3-AF6F8F55B518}|VNET_REPORT_APIS.csproj|solutionrelative:vnet_report_apis.dao\\mongocommon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09C5B77B-474E-42FB-D2F3-AF6F8F55B518}|VNET_REPORT_APIS.csproj|d:\\mydata\\vnet\\projects\\topgps\\v3\\new folder\\reportapisv\\vnet_report_apis.models\\fuelchangedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09C5B77B-474E-42FB-D2F3-AF6F8F55B518}|VNET_REPORT_APIS.csproj|solutionrelative:vnet_report_apis.models\\fuelchangedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09C5B77B-474E-42FB-D2F3-AF6F8F55B518}|VNET_REPORT_APIS.csproj|d:\\mydata\\vnet\\projects\\topgps\\v3\\new folder\\reportapisv\\vnet_report_apis.dao\\postgiscommon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09C5B77B-474E-42FB-D2F3-AF6F8F55B518}|VNET_REPORT_APIS.csproj|solutionrelative:vnet_report_apis.dao\\postgiscommon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09C5B77B-474E-42FB-D2F3-AF6F8F55B518}|VNET_REPORT_APIS.csproj|d:\\mydata\\vnet\\projects\\topgps\\v3\\new folder\\reportapisv\\vnet_report_apis.dao\\mysqlcommon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09C5B77B-474E-42FB-D2F3-AF6F8F55B518}|VNET_REPORT_APIS.csproj|solutionrelative:vnet_report_apis.dao\\mysqlcommon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09C5B77B-474E-42FB-D2F3-AF6F8F55B518}|VNET_REPORT_APIS.csproj|d:\\mydata\\vnet\\projects\\topgps\\v3\\new folder\\reportapisv\\vnet_report_apis.connectors\\communelocator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09C5B77B-474E-42FB-D2F3-AF6F8F55B518}|VNET_REPORT_APIS.csproj|solutionrelative:vnet_report_apis.connectors\\communelocator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09C5B77B-474E-42FB-D2F3-AF6F8F55B518}|VNET_REPORT_APIS.csproj|d:\\mydata\\vnet\\projects\\topgps\\v3\\new folder\\reportapisv\\vnet_report_apis.connectors\\addresslookup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09C5B77B-474E-42FB-D2F3-AF6F8F55B518}|VNET_REPORT_APIS.csproj|solutionrelative:vnet_report_apis.connectors\\addresslookup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09C5B77B-474E-42FB-D2F3-AF6F8F55B518}|VNET_REPORT_APIS.csproj|d:\\mydata\\vnet\\projects\\topgps\\v3\\new folder\\reportapisv\\vnet_report_apis.models.common\\zdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09C5B77B-474E-42FB-D2F3-AF6F8F55B518}|VNET_REPORT_APIS.csproj|solutionrelative:vnet_report_apis.models.common\\zdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09C5B77B-474E-42FB-D2F3-AF6F8F55B518}|VNET_REPORT_APIS.csproj|d:\\mydata\\vnet\\projects\\topgps\\v3\\new folder\\reportapisv\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09C5B77B-474E-42FB-D2F3-AF6F8F55B518}|VNET_REPORT_APIS.csproj|solutionrelative:properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VNET_REPORT_APIS",
+              "DocumentMoniker": "D:\\MyData\\VNET\\Projects\\TopGPS\\V3\\New folder\\ReportAPISV\\VNET_REPORT_APIS.csproj",
+              "RelativeDocumentMoniker": "VNET_REPORT_APIS.csproj",
+              "ToolTip": "D:\\MyData\\VNET\\Projects\\TopGPS\\V3\\New folder\\ReportAPISV\\VNET_REPORT_APIS.csproj",
+              "RelativeToolTip": "VNET_REPORT_APIS.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-03T08:06:49.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "D:\\MyData\\VNET\\Projects\\TopGPS\\V3\\New folder\\ReportAPISV\\VNET_REPORT_APIS\\Startup.cs",
+              "RelativeDocumentMoniker": "VNET_REPORT_APIS\\Startup.cs",
+              "ToolTip": "D:\\MyData\\VNET\\Projects\\TopGPS\\V3\\New folder\\ReportAPISV\\VNET_REPORT_APIS\\Startup.cs",
+              "RelativeToolTip": "VNET_REPORT_APIS\\Startup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T08:04:25.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VitriotoUser.cs",
+              "DocumentMoniker": "D:\\MyData\\VNET\\Projects\\TopGPS\\V3\\New folder\\ReportAPISV\\VNET_REPORT_APIS.Models\\VitriotoUser.cs",
+              "RelativeDocumentMoniker": "VNET_REPORT_APIS.Models\\VitriotoUser.cs",
+              "ToolTip": "D:\\MyData\\VNET\\Projects\\TopGPS\\V3\\New folder\\ReportAPISV\\VNET_REPORT_APIS.Models\\VitriotoUser.cs",
+              "RelativeToolTip": "VNET_REPORT_APIS.Models\\VitriotoUser.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAnwHUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T08:02:18.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FuelChangeData.cs",
+              "DocumentMoniker": "D:\\MyData\\VNET\\Projects\\TopGPS\\V3\\New folder\\ReportAPISV\\VNET_REPORT_APIS.Models\\FuelChangeData.cs",
+              "RelativeDocumentMoniker": "VNET_REPORT_APIS.Models\\FuelChangeData.cs",
+              "ToolTip": "D:\\MyData\\VNET\\Projects\\TopGPS\\V3\\New folder\\ReportAPISV\\VNET_REPORT_APIS.Models\\FuelChangeData.cs",
+              "RelativeToolTip": "VNET_REPORT_APIS.Models\\FuelChangeData.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAIA0wCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:54:55.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PostgisCommon.cs",
+              "DocumentMoniker": "D:\\MyData\\VNET\\Projects\\TopGPS\\V3\\New folder\\ReportAPISV\\VNET_REPORT_APIS.Dao\\PostgisCommon.cs",
+              "RelativeDocumentMoniker": "VNET_REPORT_APIS.Dao\\PostgisCommon.cs",
+              "ToolTip": "D:\\MyData\\VNET\\Projects\\TopGPS\\V3\\New folder\\ReportAPISV\\VNET_REPORT_APIS.Dao\\PostgisCommon.cs",
+              "RelativeToolTip": "VNET_REPORT_APIS.Dao\\PostgisCommon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:50:44.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MysqlCommon.cs",
+              "DocumentMoniker": "D:\\MyData\\VNET\\Projects\\TopGPS\\V3\\New folder\\ReportAPISV\\VNET_REPORT_APIS.Dao\\MysqlCommon.cs",
+              "RelativeDocumentMoniker": "VNET_REPORT_APIS.Dao\\MysqlCommon.cs",
+              "ToolTip": "D:\\MyData\\VNET\\Projects\\TopGPS\\V3\\New folder\\ReportAPISV\\VNET_REPORT_APIS.Dao\\MysqlCommon.cs",
+              "RelativeToolTip": "VNET_REPORT_APIS.Dao\\MysqlCommon.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAIBZwAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:49:51.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CommuneLocator.cs",
+              "DocumentMoniker": "D:\\MyData\\VNET\\Projects\\TopGPS\\V3\\New folder\\ReportAPISV\\VNET_REPORT_APIS.Connectors\\CommuneLocator.cs",
+              "RelativeDocumentMoniker": "VNET_REPORT_APIS.Connectors\\CommuneLocator.cs",
+              "ToolTip": "D:\\MyData\\VNET\\Projects\\TopGPS\\V3\\New folder\\ReportAPISV\\VNET_REPORT_APIS.Connectors\\CommuneLocator.cs",
+              "RelativeToolTip": "VNET_REPORT_APIS.Connectors\\CommuneLocator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:48:17.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AddressLookup.cs",
+              "DocumentMoniker": "D:\\MyData\\VNET\\Projects\\TopGPS\\V3\\New folder\\ReportAPISV\\VNET_REPORT_APIS.Connectors\\AddressLookup.cs",
+              "RelativeDocumentMoniker": "VNET_REPORT_APIS.Connectors\\AddressLookup.cs",
+              "ToolTip": "D:\\MyData\\VNET\\Projects\\TopGPS\\V3\\New folder\\ReportAPISV\\VNET_REPORT_APIS.Connectors\\AddressLookup.cs",
+              "RelativeToolTip": "VNET_REPORT_APIS.Connectors\\AddressLookup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:47:36.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MongoCommon.cs",
+              "DocumentMoniker": "D:\\MyData\\VNET\\Projects\\TopGPS\\V3\\New folder\\ReportAPISV\\VNET_REPORT_APIS.Dao\\MongoCommon.cs",
+              "RelativeDocumentMoniker": "VNET_REPORT_APIS.Dao\\MongoCommon.cs",
+              "ToolTip": "D:\\MyData\\VNET\\Projects\\TopGPS\\V3\\New folder\\ReportAPISV\\VNET_REPORT_APIS.Dao\\MongoCommon.cs",
+              "RelativeToolTip": "VNET_REPORT_APIS.Dao\\MongoCommon.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAawCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:47:05.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ZData.cs",
+              "DocumentMoniker": "D:\\MyData\\VNET\\Projects\\TopGPS\\V3\\New folder\\ReportAPISV\\VNET_REPORT_APIS.Models.Common\\ZData.cs",
+              "RelativeDocumentMoniker": "VNET_REPORT_APIS.Models.Common\\ZData.cs",
+              "ToolTip": "D:\\MyData\\VNET\\Projects\\TopGPS\\V3\\New folder\\ReportAPISV\\VNET_REPORT_APIS.Models.Common\\ZData.cs",
+              "RelativeToolTip": "VNET_REPORT_APIS.Models.Common\\ZData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:41:44.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "D:\\MyData\\VNET\\Projects\\TopGPS\\V3\\New folder\\ReportAPISV\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "Properties\\AssemblyInfo.cs",
+              "ToolTip": "D:\\MyData\\VNET\\Projects\\TopGPS\\V3\\New folder\\ReportAPISV\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:40:56.032Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

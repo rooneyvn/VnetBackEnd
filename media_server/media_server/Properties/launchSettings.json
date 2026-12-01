@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "VNET_MEDIA_SERVER": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:38252;http://localhost:38253"
+    }
+  }
+}

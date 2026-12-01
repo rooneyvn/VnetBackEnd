@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "VNET_REPORT_APIS": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:12089;http://localhost:12090"
+    }
+  }
+}
