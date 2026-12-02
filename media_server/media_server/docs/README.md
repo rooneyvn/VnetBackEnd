@@ -5,6 +5,14 @@ API phục vụ **ảnh camera** và **video** của thiết bị GPS (TopGPS V3
 
 Source trong thư mục này được **dịch ngược bằng ILSpy** từ `media_server_release/VNET_MEDIA_SERVER.dll`, đã được sửa để build/chạy lại được (xem [§1](#1-những-gì-đã-sửa-sau-khi-dịch-ngược)).
 
+**Bộ tài liệu:**
+
+| File | Đọc khi |
+|---|---|
+| `README.md` (file này) | Tổng quan: build/deploy, config, quy ước file trên đĩa, API, lưu ý |
+| [FLOWS.md](FLOWS.md) | Muốn biết **code chạy thế nào**: sơ đồ flow từng endpoint tới mức hàm/dòng, cache, parse tên file, bảng tra lỗi → chỗ ném ra |
+| [CODE_MAP.md](CODE_MAP.md) | Muốn **sửa code**: từng file làm gì, ai gọi, sửa X ảnh hưởng tới API nào, checklist trước deploy |
+
 ---
 
 ## Mục lục

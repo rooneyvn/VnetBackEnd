@@ -311,7 +311,7 @@ public class BC01DataModel : ReportDataModelAbstract
 		List<BC01DataModel> listReports = IAsyncCursorSourceExtensions.ToList<BC01DataModel>((IAsyncCursorSource<BC01DataModel>)(object)IMongoCollectionExtensions.Find<BC01DataModel>(bc01_collection, filter, (FindOptions)null), default(CancellationToken));
 		foreach (BC01DataModel report in listReports)
 		{
-			reports[report.report_date.ToString("dd-mm-yyyy")] = report;
+			reports[report.report_date.ToString("dd-MM-yyyy")] = report;
 		}
 		return reports;
 	}

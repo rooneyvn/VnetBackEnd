@@ -21,21 +21,27 @@ public class JobSchedule
 		new Task(CalculateReports)
 	} };
 
+	// Ngày (giờ VN) đã chạy calculate-reports gần nhất, để mỗi ngày chỉ chạy một lần.
+	private static DateTime lastCalculateReportsDate = DateTime.MinValue;
+
 	public static void RunTask(string taskname)
 	{
 		DateTime gmt7Now = DateTime.UtcNow.AddHours(7.0);
-		if (taskname == "calculate-reports" && ((gmt7Now.Hour == 3 && gmt7Now.Minute == 0) || gmt7Now.Second == 0))
+		// Chạy 1 lần/ngày lúc 03:00 giờ VN (timer gọi mỗi giây nên cần chặn chạy lặp trong phút 03:00).
+		if (taskname == "calculate-reports" && gmt7Now.Hour == 3 && gmt7Now.Minute == 0 && lastCalculateReportsDate != gmt7Now.Date)
 		{
+			lastCalculateReportsDate = gmt7Now.Date;
 			taskList[taskname] = Task.Run((Action)CalculateReports);
 		}
 	}
 
 	public static void CalculateReports()
 	{
+		// Tính báo cáo cho ngày hôm qua: [hôm qua 00:00, hôm nay 00:00)
 		DateTime toDate = DateTime.UtcNow.AddHours(7.0).Date;
 		string toDateString = toDate.ToString("yyyy-MM-dd HH:mm:ss");
 		string fromDateString = toDate.AddDays(-1.0).ToString("yyyy-MM-dd HH:mm:ss");
-		CalculateReportsFromTo(fromDateString, fromDateString);
+		CalculateReportsFromTo(fromDateString, toDateString);
 	}
 
 	public static void CalculateReportsFromTo(string from_date, string to_date)

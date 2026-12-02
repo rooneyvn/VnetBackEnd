@@ -44,13 +44,13 @@ public class ReportLogic
 			while (dt < to)
 			{
 				DateTime date = dt.Date;
-				if (!reports.ContainsKey(date.ToString("dd-mm-yyyy")))
+				if (!reports.ContainsKey(date.ToString("dd-MM-yyyy")))
 				{
 					List<ZData> zdatas = MongoCommon.GetZDataByDate(device.Id, date);
 					BC01DataModel report = new BC01DataModel(device, zdatas, locations, isDelete);
 					if (report.getValid())
 					{
-						reports[date.Date.ToString("dd-mm-yyyy")] = report;
+						reports[date.Date.ToString("dd-MM-yyyy")] = report;
 						if (date < nowDate)
 						{
 							try
